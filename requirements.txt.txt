@@ -1,0 +1,4 @@
+mtcnn
+opencv-python
+matplotlib
+numpy
